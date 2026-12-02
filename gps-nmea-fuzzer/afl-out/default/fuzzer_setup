@@ -1,0 +1,6 @@
+# environment variables:
+AFL_CUSTOM_INFO_PROGRAM=./gps-nmea-afl
+AFL_CUSTOM_INFO_PROGRAM_ARGV=
+AFL_CUSTOM_INFO_OUT=afl-out/default
+# command line:
+'/opt/homebrew/Cellar/afl++/5.03c/libexec/afl-fuzz' '-i' 'corpus' '-o' 'afl-out' '--' './gps-nmea-afl'
