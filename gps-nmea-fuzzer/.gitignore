@@ -1,0 +1,5 @@
+gps-nmea-afl
+gps-nmea-afl-asan
+*.dSYM
+afl-out
+reports

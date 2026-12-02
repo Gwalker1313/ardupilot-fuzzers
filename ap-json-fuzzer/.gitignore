@@ -1,0 +1,5 @@
+ap-json-afl
+ap-json-afl-asan
+*.dSYM
+afl-out
+reports

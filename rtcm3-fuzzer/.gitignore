@@ -1,0 +1,5 @@
+rtcm3-afl
+rtcm3-afl-asan
+afl-out
+reports
+*.dSYM

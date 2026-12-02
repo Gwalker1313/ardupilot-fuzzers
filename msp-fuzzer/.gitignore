@@ -1,0 +1,5 @@
+msp-afl
+msp-afl-asan
+*.dSYM
+afl-out
+reports
