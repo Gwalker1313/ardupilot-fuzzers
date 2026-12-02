@@ -2,7 +2,7 @@
 
 This AFL++ harness fuzzes ArduPilot's `RTCM3_Parser` with a complete raw RTCM
 byte stream per input. It builds the production parser directly from the
-adjacent `../ardupilot` checkout; the small `compat/` layer supplies only the
+`../../ardupilot` checkout; the small `compat/` layer supplies only the
 CRC-24 declaration that parser requires.
 
 ## Build and run

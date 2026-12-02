@@ -1,7 +1,7 @@
 # ArduPilot MSP serial-parser fuzzer
 
 This AFL++ harness fuzzes the production MSP receive state machine in
-`../ardupilot/libraries/AP_MSP/msp.cpp`. Each input is an uninterrupted serial
+`../../ardupilot/libraries/AP_MSP/msp.cpp`. Each input is an uninterrupted serial
 stream. The harness begins with a clean `msp_port_t` and checks the accepted
 command state for input-buffer, offset, and version invariants.
 
